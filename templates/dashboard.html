@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% set title = "Dashboard" %}
+
+{% block content %}
+<p>You are logged in as <strong>{{ username }}</strong>.</p>
+<p><a href="{{ url_for('logout') }}">Log out</a></p>
+{% endblock %}
